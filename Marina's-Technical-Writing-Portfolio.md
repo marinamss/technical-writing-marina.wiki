@@ -13,7 +13,7 @@ Start documenting
 ![This is marina](https://github.com/marinamss/technical-writing-marina/blob/main/marina.jpg)
 
 ## Link
-[Globo](www.globo.com)
+[Globo](https://www.globo.com)
 
 ## Email link
 [email](mailto:marina@outlook.com)
