@@ -30,3 +30,10 @@ Start documenting
 [5.Link](https://github.com/marinamss/technical-writing-marina/wiki/Marina's-Technical-Writing-Portfolio#link)
 
 [6.E-mail link](https://github.com/marinamss/technical-writing-marina/wiki/Marina's-Technical-Writing-Portfolio#email-link)
+
+## YouTube Video
+div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
