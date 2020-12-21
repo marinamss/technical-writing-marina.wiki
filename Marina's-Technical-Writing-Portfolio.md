@@ -16,4 +16,4 @@ Start documenting
 [Globo](www.globo.com)
 
 ## Email link
-[email](marina@outlook.com)
+[email](mailto:marina@outlook.com)
