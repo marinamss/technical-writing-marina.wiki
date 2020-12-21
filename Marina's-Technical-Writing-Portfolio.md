@@ -11,3 +11,9 @@ Start documenting
 
 ## Image
 ![This is marina](https://github.com/marinamss/technical-writing-marina/blob/main/marina.jpg)
+
+## Link
+[Globo](www.globo.com)
+
+## Email link
+[email](marina@outlook.com)
