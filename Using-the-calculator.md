@@ -21,7 +21,7 @@ The calculator app interface is like a simple calculator. Type the numbers and e
 
 ### Ex: 
 You bought a sandwich that costs $5 and a coffee that costs $1,50. Use the calculator to find out the price of your final bill:
-1. Open the app [see on "How to find it"]
+1. Open the app [see on "[How to find it](https://github.com/marinamss/technical-writing-marina/wiki/Using-the-calculator#how-to-find-it)"]
 2. Click on number 5
 3. Click +
 4. Click on number 1
