@@ -1,6 +1,6 @@
 ### Summary
 
-Here you will learn how to upload photos that are saved on your Mac to Polar Photo Editor.
+Here you will learn how to upload photos that are saved on your Mac to [Polar Photo Editor](https://github.com/marinamss/technical-writing-marina/wiki/How-to-use-Polar-Photo-Editor-on-my-Mac%3F).
 
 ### Detailed Overview
 
