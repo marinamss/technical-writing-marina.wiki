@@ -6,7 +6,7 @@ Here you will learn how to upload photos that are saved on your Mac to Polar Pho
 
 In this section you will be able to:
 * [Find the upload button](https://github.com/marinamss/technical-writing-marina/wiki/How-can-I-upload-photos-to-Polar-Photo-Editor-from-my-Mac%3F#find-the-upload-button)
-* Open the selected image on Polar Photo Editor
+* [Open the selected image on Polar Photo Editor](https://github.com/marinamss/technical-writing-marina/wiki/How-can-I-upload-photos-to-Polar-Photo-Editor-from-my-Mac%3F#open-the-selected-image-on-polar-photo-editor)
 
 
 ## Find the upload button
