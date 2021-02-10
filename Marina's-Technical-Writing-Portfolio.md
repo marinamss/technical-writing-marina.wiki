@@ -4,4 +4,4 @@
 
 2- [How to use Polar Photo Editor on my Mac?](https://github.com/marinamss/technical-writing-marina/wiki/How-to-use-Polar-Photo-Editor-on-my-Mac%3F)
 
-3- Kindle Basic User Guide
+3- [Kindle Basic User Guide](https://github.com/marinamss/technical-writing-marina/wiki/Kindle-Basic-User-Guide-(Technical-Writing))
