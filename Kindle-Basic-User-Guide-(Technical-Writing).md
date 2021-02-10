@@ -1,0 +1,24 @@
+## Summary
+
+This is a guide to help using Amazon's reading device: Kindle. You will find here all instructions necessary for this activity.
+
+## Detailed Overview
+
+In this guide you will learn:
+
+* How to get started with Kindle
+* How to create an Amazon Kindle account 
+* How to update digital book files to your Kindle device
+* How to buy digital books files from Amazon.com
+* How to upload digital books files from your computer
+* How to upload digital books files from Amazon.com
+* How to create reading lists on Kindle
+* How to find books recommendations on Kindle
+* How to create reading collections on Kindle
+* How to edit personal account info on Kindle
+* How to access the internet from Kindle
+* How to edit Kindle's configuration
+* How to use Kindle's reading tools
+
+## Reference
+[Kindle E-reader Family](https://www.amazon.com/Amazon-Kindle-Ereader-Family/)
