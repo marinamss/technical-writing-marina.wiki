@@ -1,8 +1,8 @@
 ## Summary
-Kindle is a book-reading tablet, used to archive, transport and read digital books created in PUB files. Here you will learn how to use this device.
+Kindle is a book-reading tablet used to archive, transport, and read digital books created in PUB files. Here you will learn how to use this device.
 
 ## Detailed Overview
-In Kindle you are able to:
+In Kindle, you can:
 
 * Upload digital books files to your Kindle device
 * Create an Amazon Kindle's account
@@ -16,6 +16,9 @@ In Kindle you are able to:
 * Access the internet
 * Edit Kindle device's configuration
 * Use Kindle tools to interact with your book (take notes, use the dictionary)
+
+## Example
+A PDF file of a book can be uploaded to be read on a Kindle device. 
 
 ## References
 www.amazon.com
