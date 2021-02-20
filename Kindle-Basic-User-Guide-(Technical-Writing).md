@@ -8,8 +8,8 @@ In this guide, you will learn:
 
 * [How to get started with Kindle](https://github.com/marinamss/technical-writing-marina/wiki/Getting-Started-with-Kindle)
 * [How to create an Amazon Kindle account](https://github.com/marinamss/technical-writing-marina/wiki/How-to-create-an-Amazon-Kindle-account%3F) 
-* [How to update digital book files to your Kindle device?](https://github.com/marinamss/technical-writing-marina/wiki/How-to-update-digital-book-files-to-your-Kindle-device%3F)
-* How to buy digital books files from Amazon.com
+* How to upload digital book files to your Kindle device?
+* [How to buy e-books on Amazon.com?](https://github.com/marinamss/technical-writing-marina/wiki/How-to-update-digital-book-files-to-your-Kindle-device%3F)
 * How to upload digital books files from your computer
 * How to upload digital books files from Amazon.com
 * How to create reading lists on Kindle
