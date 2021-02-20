@@ -1,1 +1,0 @@
-![Marina Writer](https://github.com/marinamss/technical-writing-marina/blob/main/2.png)
